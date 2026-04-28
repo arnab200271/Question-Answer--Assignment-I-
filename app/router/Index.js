@@ -1,0 +1,11 @@
+const express = require('express')
+const router = express.Router()
+const authRouter = require('../router/Auth.router')
+const categoryRouter = require('../router/Category.router')
+const questionRouter = require('../router/Question.router')
+const answerRouter = require('../router/Answe.Router')
+router.use("/api/v1", authRouter)
+router.use("/api/v1",categoryRouter)
+router.use("/api/v1",questionRouter)
+router.use("/api/v1",answerRouter)
+module.exports = router
